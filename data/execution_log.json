@@ -1,44 +1,5 @@
 [
   {
-    "execution_time": "2026-11-27 00:17:35",
-    "status": "passed",
-    "records_collected": 15,
-    "duration_seconds": 48.51,
-    "errors": {
-      "element_not_found": 0,
-      "timeout": 0,
-      "network_error": 0,
-      "page_load_failure": 0,
-      "unexpected_error": 0
-    }
-  },
-  {
-    "execution_time": "2026-11-27 09:16:15",
-    "status": "passed",
-    "records_collected": 15,
-    "duration_seconds": 49.97,
-    "errors": {
-      "element_not_found": 0,
-      "timeout": 0,
-      "network_error": 0,
-      "page_load_failure": 0,
-      "unexpected_error": 0
-    }
-  },
-  {
-    "execution_time": "2026-11-27 19:15:40",
-    "status": "passed",
-    "records_collected": 15,
-    "duration_seconds": 53.43,
-    "errors": {
-      "element_not_found": 0,
-      "timeout": 0,
-      "network_error": 0,
-      "page_load_failure": 0,
-      "unexpected_error": 0
-    }
-  },
-  {
     "execution_time": "2026-11-28 02:22:00",
     "status": "passed",
     "records_collected": 15,
@@ -147,6 +108,19 @@
     "status": "passed",
     "records_collected": 15,
     "duration_seconds": 51.86,
+    "errors": {
+      "element_not_found": 0,
+      "timeout": 0,
+      "network_error": 0,
+      "page_load_failure": 0,
+      "unexpected_error": 0
+    }
+  },
+  {
+    "execution_time": "2026-12-01 07:25:32",
+    "status": "passed",
+    "records_collected": 15,
+    "duration_seconds": 50.29,
     "errors": {
       "element_not_found": 0,
       "timeout": 0,
