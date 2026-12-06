@@ -1,18 +1,5 @@
 [
   {
-    "execution_time": "2026-12-02 05:11:09",
-    "status": "passed",
-    "records_collected": 15,
-    "duration_seconds": 49.47,
-    "errors": {
-      "element_not_found": 0,
-      "timeout": 0,
-      "network_error": 0,
-      "page_load_failure": 0,
-      "unexpected_error": 0
-    }
-  },
-  {
     "execution_time": "2026-12-03 05:52:41",
     "status": "passed",
     "records_collected": 15,
@@ -95,6 +82,19 @@
     "status": "passed",
     "records_collected": 15,
     "duration_seconds": 51.35,
+    "errors": {
+      "element_not_found": 0,
+      "timeout": 0,
+      "network_error": 0,
+      "page_load_failure": 0,
+      "unexpected_error": 0
+    }
+  },
+  {
+    "execution_time": "2026-12-06 02:09:19",
+    "status": "passed",
+    "records_collected": 15,
+    "duration_seconds": 50.54,
     "errors": {
       "element_not_found": 0,
       "timeout": 0,
