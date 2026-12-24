@@ -1,70 +1,5 @@
 [
   {
-    "execution_time": "2026-12-20 01:32:55",
-    "status": "passed",
-    "records_collected": 15,
-    "duration_seconds": 50.46,
-    "errors": {
-      "element_not_found": 0,
-      "timeout": 0,
-      "network_error": 0,
-      "page_load_failure": 0,
-      "unexpected_error": 0
-    }
-  },
-  {
-    "execution_time": "2026-12-20 07:20:57",
-    "status": "passed",
-    "records_collected": 15,
-    "duration_seconds": 50.05,
-    "errors": {
-      "element_not_found": 0,
-      "timeout": 0,
-      "network_error": 0,
-      "page_load_failure": 0,
-      "unexpected_error": 0
-    }
-  },
-  {
-    "execution_time": "2026-12-20 13:56:51",
-    "status": "passed",
-    "records_collected": 15,
-    "duration_seconds": 49.88,
-    "errors": {
-      "element_not_found": 0,
-      "timeout": 0,
-      "network_error": 0,
-      "page_load_failure": 0,
-      "unexpected_error": 0
-    }
-  },
-  {
-    "execution_time": "2026-12-20 18:04:07",
-    "status": "passed",
-    "records_collected": 15,
-    "duration_seconds": 51.96,
-    "errors": {
-      "element_not_found": 0,
-      "timeout": 0,
-      "network_error": 0,
-      "page_load_failure": 0,
-      "unexpected_error": 0
-    }
-  },
-  {
-    "execution_time": "2026-12-20 22:01:00",
-    "status": "passed",
-    "records_collected": 15,
-    "duration_seconds": 49.93,
-    "errors": {
-      "element_not_found": 0,
-      "timeout": 0,
-      "network_error": 0,
-      "page_load_failure": 0,
-      "unexpected_error": 0
-    }
-  },
-  {
     "execution_time": "2026-12-21 00:58:46",
     "status": "passed",
     "records_collected": 15,
@@ -199,6 +134,19 @@
     "status": "passed",
     "records_collected": 15,
     "duration_seconds": 50.1,
+    "errors": {
+      "element_not_found": 0,
+      "timeout": 0,
+      "network_error": 0,
+      "page_load_failure": 0,
+      "unexpected_error": 0
+    }
+  },
+  {
+    "execution_time": "2026-12-24 01:00:30",
+    "status": "passed",
+    "records_collected": 15,
+    "duration_seconds": 49.28,
     "errors": {
       "element_not_found": 0,
       "timeout": 0,
