@@ -1,61 +1,4 @@
 Date,Period,Weather,High Temp (F),Low Temp (F),Real Feel (F),Humidity (%),Executed At
-"Tuesday, December 29 2026",All day,,92.0,71.0,91.0,25.0,2026-12-15 05:51:32
-"Tuesday, December 29 2026",All day,,92.0,71.0,91.0,25.0,2026-12-16 01:43:49
-"Tuesday, December 29 2026",All day,,92.0,71.0,91.0,25.0,2026-12-16 12:58:41
-"Tuesday, December 29 2026",All day,,92.0,71.0,91.0,25.0,2026-12-16 21:30:39
-"Tuesday, December 29 2026",All day,,92.0,71.0,91.0,25.0,2026-12-17 01:58:53
-"Tuesday, December 29 2026",All day,Cloudy,94.0,76.0,99.0,2.0,2026-12-17 08:00:57
-"Tuesday, December 29 2026",All day,Cloudy,94.0,76.0,99.0,2.0,2026-12-17 14:56:11
-"Tuesday, December 29 2026",All day,Cloudy,94.0,76.0,99.0,2.0,2026-12-17 19:28:48
-"Tuesday, December 29 2026",All day,Cloudy,94.0,76.0,99.0,2.0,2026-12-17 23:15:58
-"Tuesday, December 29 2026",All day,Cloudy,94.0,76.0,99.0,2.0,2026-12-18 03:05:40
-"Tuesday, December 29 2026",All day,"Partly Sunny, Sunny",94.0,75.0,100.0,4.0,2026-12-18 10:11:11
-"Tuesday, December 29 2026",All day,"Partly Sunny, Sunny",94.0,75.0,100.0,4.0,2026-12-18 16:33:57
-"Tuesday, December 29 2026",All day,"Partly Sunny, Sunny",94.0,75.0,100.0,4.0,2026-12-18 20:53:48
-"Tuesday, December 29 2026",All day,"Partly Sunny, Sunny",94.0,75.0,100.0,4.0,2026-12-19 00:00:12
-"Tuesday, December 29 2026",All day,"Partly Sunny, Sunny",94.0,75.0,100.0,4.0,2026-12-19 04:00:02
-"Tuesday, December 29 2026",All day,Sunny,94.0,76.0,103.0,2.0,2026-12-19 09:53:59
-"Tuesday, December 29 2026",All day,Sunny,94.0,76.0,103.0,2.0,2026-12-19 15:16:37
-"Tuesday, December 29 2026",All day,Sunny,94.0,76.0,103.0,2.0,2026-12-19 19:25:48
-"Tuesday, December 29 2026",All day,Sunny,94.0,76.0,103.0,2.0,2026-12-19 22:39:28
-"Tuesday, December 29 2026",All day,Sunny,94.0,76.0,103.0,2.0,2026-12-20 01:32:55
-"Tuesday, December 29 2026",All day,,93.0,76.0,101.0,1.0,2026-12-20 07:20:57
-"Tuesday, December 29 2026",All day,"Partly Sunny, Sunny",96.0,76.0,105.0,6.0,2026-12-20 13:56:51
-"Tuesday, December 29 2026",All day,"Partly Sunny, Sunny",96.0,76.0,105.0,6.0,2026-12-20 18:04:07
-"Tuesday, December 29 2026",All day,"Partly Sunny, Sunny",96.0,78.0,105.0,6.0,2026-12-20 22:01:00
-"Tuesday, December 29 2026",All day,"Partly Sunny, Sunny",96.8,78.8,105.8,6.0,2026-12-21 00:58:46
-"Tuesday, December 29 2026",All day,"Partly Sunny, Sunny",96.0,78.0,105.0,6.0,2026-12-21 06:47:20
-"Tuesday, December 29 2026",Afternoon,"Rain, Partly Sunny, Sunny",94.0,78.0,103.0,57.0,2026-12-21 16:27:07
-"Tuesday, December 29 2026",Afternoon,"Rain, Partly Sunny, Sunny",95.0,79.0,104.0,57.0,2026-12-21 23:21:57
-"Tuesday, December 29 2026",Afternoon,"Rain, Partly Sunny, Sunny",95.0,79.0,104.0,57.0,2026-12-22 04:46:41
-"Tuesday, December 29 2026",Afternoon,"Rain, Partly Sunny, Sunny",95.0,78.0,104.0,55.0,2026-12-22 12:18:14
-"Tuesday, December 29 2026",Afternoon,"Rain, Partly Sunny, Sunny",95.0,78.0,105.0,55.0,2026-12-22 19:45:37
-"Tuesday, December 29 2026",Afternoon,"Rain, Partly Sunny, Sunny",95.0,78.0,105.0,55.0,2026-12-23 00:02:51
-"Tuesday, December 29 2026",Afternoon,"Rain, Partly Sunny, Sunny",95.0,78.0,105.0,55.0,2026-12-23 06:44:50
-"Tuesday, December 29 2026",All day,Sunny,95.0,76.0,107.0,3.0,2026-12-23 14:31:22
-"Tuesday, December 29 2026",All day,Sunny,94.0,78.0,104.0,3.0,2026-12-23 20:19:03
-"Tuesday, December 29 2026",All day,Sunny,94.0,78.0,104.0,3.0,2026-12-24 01:00:30
-"Tuesday, December 29 2026",All day,Sunny,94.0,78.0,104.0,3.0,2026-12-24 07:07:05
-"Tuesday, December 29 2026","Afternoon, Morning",Cloudy,94.0,78.0,100.0,3.0,2026-12-24 15:14:37
-"Tuesday, December 29 2026","Afternoon, Morning",Cloudy,94.0,78.0,101.0,3.0,2026-12-24 20:57:13
-"Tuesday, December 29 2026","Afternoon, Morning",Cloudy,94.0,78.0,101.0,3.0,2026-12-25 00:59:49
-"Tuesday, December 29 2026","Afternoon, Morning",Cloudy,94.0,78.0,101.0,3.0,2026-12-25 07:24:55
-"Tuesday, December 29 2026",All day,"Cloudy, Sun",94.0,78.0,102.0,4.0,2026-12-25 15:20:13
-"Tuesday, December 29 2026",All day,"Cloudy, Sun",94.0,78.0,102.0,4.0,2026-12-25 21:00:25
-"Tuesday, December 29 2026",All day,"Cloudy, Sun",94.0,78.0,102.0,4.0,2026-12-26 00:57:03
-"Tuesday, December 29 2026",All day,"Cloudy, Sun",94.0,78.0,102.0,4.0,2026-12-26 06:53:58
-"Tuesday, December 29 2026",All day,Cloudy,94.0,78.0,102.0,3.0,2026-12-26 13:53:38
-"Tuesday, December 29 2026",All day,Cloudy,94.0,78.0,101.0,3.0,2026-12-26 18:32:43
-"Tuesday, December 29 2026",All day,Cloudy,94.0,78.0,101.0,3.0,2026-12-26 22:33:03
-"Tuesday, December 29 2026",All day,Cloudy,94.0,78.0,101.0,3.0,2026-12-27 02:06:46
-"Tuesday, December 29 2026",Morning,Cloudy,93.0,78.0,100.0,6.0,2026-12-27 09:38:34
-"Tuesday, December 29 2026",Morning,Cloudy,93.0,78.0,100.0,6.0,2026-12-27 16:44:34
-"Tuesday, December 29 2026",Morning,Cloudy,93.0,77.0,99.0,6.0,2026-12-27 21:12:01
-"Tuesday, December 29 2026",Morning,Cloudy,93.0,77.0,99.0,6.0,2026-12-28 01:48:57
-"Tuesday, December 29 2026",All day,Cloudy,94.0,77.0,102.0,3.0,2026-12-28 08:59:59
-"Tuesday, December 29 2026",All day,Cloudy,93.0,77.0,104.0,3.0,2026-12-28 19:47:43
-"Tuesday, December 29 2026",All day,Cloudy,93.0,77.0,104.0,3.0,2026-12-29 02:42:22
-"Tuesday, December 29 2026",All day,Sun,93.0,76.0,104.0,3.0,2026-12-29 10:13:58
 "Wednesday, December 30 2026",All day,Sunny,93.0,73.0,99.0,20.0,2026-12-16 01:43:49
 "Wednesday, December 30 2026",All day,Sunny,94.0,73.0,101.0,10.0,2026-12-16 12:58:41
 "Wednesday, December 30 2026",All day,Sunny,94.0,73.0,101.0,10.0,2026-12-16 21:30:39
@@ -183,43 +126,58 @@ Date,Period,Weather,High Temp (F),Low Temp (F),Real Feel (F),Humidity (%),Execut
 "Saturday, January 2 2027",Afternoon,"Rain, Cloudy",94.0,78.0,102.0,70.0,2027-01-01 03:24:21
 "Saturday, January 2 2027",Afternoon,"Rain, Sun",94.0,78.0,103.0,64.0,2027-01-01 11:58:24
 "Saturday, January 2 2027",Afternoon,"Rain, Sun",95.0,77.0,105.0,64.0,2027-01-01 19:23:13
+"Saturday, January 2 2027",Afternoon,"Rain, Sun",95.0,77.0,105.0,64.0,2027-01-02 00:59:26
 "Sunday, January 3 2027",Afternoon,"Rain, Partly Sunny, Sunny",95.0,78.0,105.0,58.0,2027-01-01 03:24:21
 "Sunday, January 3 2027",All day,Sunny,95.0,78.0,103.0,25.0,2027-01-01 11:58:24
 "Sunday, January 3 2027",All day,Sunny,95.0,78.0,104.0,25.0,2027-01-01 19:23:13
+"Sunday, January 3 2027",All day,Sunny,95.0,78.0,104.0,25.0,2027-01-02 00:59:26
 "Monday, January 4 2027",All day,,95.0,77.0,103.0,2.0,2027-01-01 03:24:21
 "Monday, January 4 2027",All day,Sunny,94.0,77.0,104.0,25.0,2027-01-01 11:58:24
 "Monday, January 4 2027",All day,Sunny,95.0,77.0,103.0,25.0,2027-01-01 19:23:13
+"Monday, January 4 2027",All day,Sunny,95.0,77.0,103.0,25.0,2027-01-02 00:59:26
 "Tuesday, January 5 2027",All day,Sun,95.0,77.0,104.0,2.0,2027-01-01 03:24:21
 "Tuesday, January 5 2027",All day,Sun,96.0,77.0,104.0,25.0,2027-01-01 11:58:24
 "Tuesday, January 5 2027",All day,Sun,95.0,78.0,104.0,25.0,2027-01-01 19:23:13
+"Tuesday, January 5 2027",All day,Sun,95.0,78.0,104.0,25.0,2027-01-02 00:59:26
 "Wednesday, January 6 2027",Afternoon,"Rain, Partly Sunny, Sunny",95.0,77.0,104.0,75.0,2027-01-01 03:24:21
 "Wednesday, January 6 2027",Afternoon,"Rain, Partly Sunny, Sunny",95.0,76.0,104.0,81.0,2027-01-01 11:58:24
 "Wednesday, January 6 2027",Afternoon,"Rain, Partly Sunny, Sunny",95.0,77.0,106.0,80.0,2027-01-01 19:23:13
+"Wednesday, January 6 2027",Afternoon,"Rain, Partly Sunny, Sunny",95.0,77.0,106.0,80.0,2027-01-02 00:59:26
 "Thursday, January 7 2027",Afternoon,"Rain, Partly Sunny, Sunny",95.0,75.0,103.0,63.0,2027-01-01 03:24:21
 "Thursday, January 7 2027",Afternoon,Rain,94.0,73.0,102.0,57.0,2027-01-01 11:58:24
 "Thursday, January 7 2027",Afternoon,Rain,95.0,76.0,102.0,57.0,2027-01-01 19:23:13
+"Thursday, January 7 2027",Afternoon,Rain,95.0,76.0,102.0,57.0,2027-01-02 00:59:26
 "Friday, January 8 2027",All day,Sun,93.0,74.0,99.0,3.0,2027-01-01 03:24:21
 "Friday, January 8 2027",All day,,94.0,75.0,101.0,11.0,2027-01-01 11:58:24
 "Friday, January 8 2027",All day,,95.0,75.0,101.0,11.0,2027-01-01 19:23:13
+"Friday, January 8 2027",All day,,95.0,75.0,101.0,11.0,2027-01-02 00:59:26
 "Saturday, January 9 2027",All day,Sun,95.0,76.0,101.0,3.0,2027-01-01 03:24:21
 "Saturday, January 9 2027",Afternoon,"Rain, Sun",93.0,78.0,100.0,63.0,2027-01-01 11:58:24
 "Saturday, January 9 2027",Afternoon,"Rain, Sun",94.0,78.0,102.0,63.0,2027-01-01 19:23:13
+"Saturday, January 9 2027",Afternoon,"Rain, Sun",94.0,78.0,102.0,63.0,2027-01-02 00:59:26
 "Sunday, January 10 2027","Afternoon, Morning",Cloudy,94.0,77.0,100.0,5.0,2027-01-01 03:24:21
 "Sunday, January 10 2027","Afternoon, Morning",Cloudy,94.0,78.0,102.0,16.0,2027-01-01 11:58:24
 "Sunday, January 10 2027",Afternoon,"Thunderstorm, Cloudy",95.0,78.0,103.0,55.0,2027-01-01 19:23:13
+"Sunday, January 10 2027",Afternoon,"Thunderstorm, Cloudy",95.0,78.0,103.0,55.0,2027-01-02 00:59:26
 "Monday, January 11 2027",Afternoon,"Rain, Cloudy",94.0,76.0,105.0,56.0,2027-01-01 03:24:21
 "Monday, January 11 2027",Afternoon,"Rain, Cloudy",93.0,77.0,101.0,55.0,2027-01-01 11:58:24
 "Monday, January 11 2027",Afternoon,"Rain, Cloudy",93.0,77.0,101.0,55.0,2027-01-01 19:23:13
+"Monday, January 11 2027",Afternoon,"Rain, Cloudy",93.0,77.0,101.0,55.0,2027-01-02 00:59:26
 "Tuesday, January 12 2027",All day,"Rain, Cloudy",93.0,77.0,102.0,55.0,2027-01-01 03:24:21
 "Tuesday, January 12 2027",All day,Sun,93.0,78.0,100.0,25.0,2027-01-01 11:58:24
 "Tuesday, January 12 2027",All day,Sun,93.0,78.0,100.0,25.0,2027-01-01 19:23:13
+"Tuesday, January 12 2027",All day,Sun,93.0,78.0,100.0,25.0,2027-01-02 00:59:26
 "Wednesday, January 13 2027",All day,"Partly Sunny, Sunny",95.0,72.0,104.0,25.0,2027-01-01 03:24:21
 "Wednesday, January 13 2027",Afternoon,"Rain, Cloudy",94.0,77.0,103.0,58.0,2027-01-01 11:58:24
 "Wednesday, January 13 2027",Afternoon,"Rain, Cloudy",94.0,77.0,103.0,58.0,2027-01-01 19:23:13
+"Wednesday, January 13 2027",Afternoon,"Rain, Cloudy",94.0,77.0,103.0,58.0,2027-01-02 00:59:26
 "Thursday, January 14 2027",All day,Cloudy,94.0,71.0,102.0,25.0,2027-01-01 03:24:21
 "Thursday, January 14 2027",All day,Cloudy,94.0,71.0,102.0,25.0,2027-01-01 11:58:24
 "Thursday, January 14 2027",All day,Cloudy,94.0,71.0,102.0,25.0,2027-01-01 19:23:13
+"Thursday, January 14 2027",All day,Cloudy,94.0,71.0,102.0,25.0,2027-01-02 00:59:26
 "Friday, January 15 2027",All day,Cloudy,95.0,71.0,104.0,25.0,2027-01-01 03:24:21
 "Friday, January 15 2027",All day,Cloudy,95.0,71.0,104.0,25.0,2027-01-01 11:58:24
 "Friday, January 15 2027",All day,Cloudy,95.0,71.0,104.0,25.0,2027-01-01 19:23:13
+"Friday, January 15 2027",All day,Cloudy,95.0,71.0,104.0,25.0,2027-01-02 00:59:26
 "Saturday, January 16 2027",All day,Sunny,95.0,70.0,104.0,10.0,2027-01-01 19:23:13
+"Saturday, January 16 2027",All day,Sunny,95.0,70.0,104.0,10.0,2027-01-02 00:59:26
